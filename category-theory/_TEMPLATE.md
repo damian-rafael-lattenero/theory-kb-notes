@@ -37,5 +37,5 @@ with its citation. Nothing here without a source.>
 
 ## Sources
 
-- <Book>, §<n> — `../official/<mirror>/<path>`
+- <Book>, §<n> — `../../official/<mirror>/<path>`
 - <Paper or page> — <URL> (read 2026-11-26)
