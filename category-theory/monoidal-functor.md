@@ -7,7 +7,9 @@
 ## The shape
 
 No text of the two mirrors defines "monoidal functor" (no hit for the phrase in `milewski-ctfp`
-or `poly-book`). The shape below is the one the Typeclassopedia gives for Haskell, which names it a
+or `poly-book`).
+
+The shape below is the one the Typeclassopedia gives for Haskell, which names it a
 "*lax* monoidal functor".
 
 - Background: a monoidal category is "a category `C` equipped with a bifunctor called the tensor

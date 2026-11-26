@@ -58,37 +58,40 @@ Only what the "Read at" column says was read. An abstract supports its own sente
 |---|---|---|---|---|
 | Sheaves are the canonical datastructure for sensor integration | Robinson, 2016 (v3); *Information Fusion* 36, 208–224, 2017 per the Scholar listing | arXiv 1603.01446 | https://arxiv.org/abs/1603.01446 and §1–2 of https://arxiv.org/html/1603.01446v3 | `sheaf` |
 | A Sheaf-Theoretic Characterization of Tasks in Distributed Systems | Felber et al., 2025 (v2) | arXiv 2503.02556 | https://arxiv.org/abs/2503.02556 — abstract page | `sheaf` |
-| Functorial Data Migration | Spivak, 2010 (v4, 2013) | arXiv 1009.1166 | https://arxiv.org/abs/1009.1166 — abstract page | `functor` |
+| Functorial Data Migration | Spivak, 2010 (v4, 2013) | arXiv 1009.1166 | https://arxiv.org/abs/1009.1166 — abstract page | `category`, `functor`, `natural-transformation`, `kan-extension` |
 | Algebraic Databases | Schultz, Spivak, Vasilakopoulou & Wisnesky, 2016 (v3, 2025-01-16) | arXiv 1602.03501 | https://arxiv.org/abs/1602.03501 — abstract page | `profunctor` |
 | Profunctor Optics: Modular Data Accessors | Pickering, Gibbons & Wu, 2017 | arXiv 1703.10857 | https://arxiv.org/abs/1703.10857 — abstract page | `profunctor`, `optics` |
 | Backprop as Functor: A compositional perspective on supervised learning | Fong, Spivak & Tuyéras, 2017 (v3, 2019) | arXiv 1711.10455 | https://arxiv.org/abs/1711.10455 — abstract page | `monoidal-functor`, `category-theory-and-ai` |
 | Mathematical Foundations for a Compositional Distributional Model of Meaning | Coecke, Sadrzadeh & Clark, 2010 | arXiv 1003.4394 | https://arxiv.org/abs/1003.4394 — abstract page | `monoidal-category`, `category-theory-and-ai` |
 | A Categorical Analysis of Large Language Models and Why LLMs Circumvent the Symbol Grounding Problem | Floridi, Jia & Tohmé, 2025 | arXiv 2512.09117 | https://arxiv.org/abs/2512.09117 — title verified twice; the abstract was seen only in the Scholar snippet | `category-theory-and-ai` |
 | LeanCat: A Benchmark Suite for Formal Category Theory in Lean (Part I: 1-Categories) | Xu et al., 2025 (v2, 2026-02-25) | arXiv 2512.24796 | https://arxiv.org/abs/2512.24796 — abstract page | `category-theory-and-ai` |
-| Self-Revising Discovery Systems for Science: A Categorical Framework for Agentic Artificial Intelligence | Buehler, 2026 (v2) | arXiv 2606.01444 | https://arxiv.org/abs/2606.01444 — abstract page | `kan-extension`, `category-theory-and-ai` |
-| The Cognitive Categorical Transformer: Category-Theoretic Inductive Biases for Language Modeling | Kari et al., 2026 | arXiv 2605.28864 | https://arxiv.org/abs/2605.28864 — abstract page | `category-theory-and-ai` |
+| Self-Revising Discovery Systems for Science: A Categorical Framework for Agentic Artificial Intelligence | Buehler, 2026 (v2) | arXiv 2606.01444 | https://arxiv.org/abs/2606.01444 — abstract page | `functor`, `kan-extension`, `sheaf`, `category-theory-and-ai` |
+| The Cognitive Categorical Transformer: Category-Theoretic Inductive Biases for Language Modeling | Kari et al., 2026 | arXiv 2605.28864 | https://arxiv.org/abs/2605.28864 — abstract page | `sheaf`, `category-theory-and-ai` |
 | Rethinking AI: From Functions to Functors | Mahadevan, 2026 — *Proceedings of the AAAI Conference on Artificial Intelligence* 40(46), 39737–39744 | DOI 10.1609/aaai.v40i46.41329 | https://ojs.aaai.org/index.php/AAAI/article/view/41329 — abstract page | `functor`, `category-theory-and-ai` |
 | Conflict-free Replicated Data Types | Preguiça, Baquero & Shapiro, author version of 2018-02-20 | none captured (the file name says Springer 2018) | https://www.lip6.fr/Marc.Shapiro/papers/2018/CRDTs-Springer2018-authorversion.pdf — first 30000 characters | `monoid-object` |
 
 ## Web
 
+The pages of a language's documentation are cited in the language table of the notes listed; the ids
+are in learning order.
+
 | Page | Author | URL | Read at | Used for |
 |---|---|---|---|---|
 | Word count is a monoid homomorphism and, who cares? (2013-04-30) | David M. Andrzejewski | https://blog.david-andrzejewski.com/mapreduce-monoid.html | 2026-11-26, whole page | `monoid-object` |
 | Event Sourcing: Projections | domaincentric.net | https://domaincentric.net/blog/event-sourcing-projections | 2026-11-26, first 6000 characters | `f-algebra` |
-| Middleware (http4s v1) | http4s | https://http4s.org/v1/docs/middleware.html | 2026-11-26, first 7000 characters | `kleisli-category` |
-| Kleisli (cats) | Typelevel | https://typelevel.org/cats/datatypes/kleisli.html | 2026-11-26, first 6000 characters | `kleisli-category`, `functor` |
-| Railway Oriented Programming | Scott Wlaschin | https://fsharpforfunandprofit.com/rop/ | 2026-11-26, whole page | `kleisli-category`, `monoidal-functor` |
-| Typed errors | Arrow | https://arrow-kt.io/learn/typed-errors/ | 2026-11-26, whole page | `kleisli-category`, `monoidal-functor` |
-| Wrapper types | Arrow | https://arrow-kt.io/learn/typed-errors/wrappers/ | 2026-11-26, whole page | `functor`, `limit-colimit` |
-| Either & Ior (& Result) | Arrow | https://arrow-kt.io/learn/typed-errors/wrappers/either-and-ior/ | 2026-11-26, whole page | `monoid-object`, `kleisli-category` |
+| Middleware (http4s v1) | http4s | https://http4s.org/v1/docs/middleware.html | 2026-11-26, first 7000 characters | `category`, `kleisli-category` |
+| Kleisli (cats) | Typelevel | https://typelevel.org/cats/datatypes/kleisli.html | 2026-11-26, first 6000 characters | `category`, `functor`, `natural-transformation`, `adjunction`, `monoidal-functor`, `monoid-object`, `kleisli-category`, `free-forgetful`, `exponential-ccc`, `yoneda`, `kan-extension`, `contravariant-functor`, `profunctor`, `comonad` |
+| Railway Oriented Programming | Scott Wlaschin | https://fsharpforfunandprofit.com/rop/ | 2026-11-26, whole page | `monoidal-functor`, `monoid-object`, `kleisli-category` |
+| Typed errors | Arrow | https://arrow-kt.io/learn/typed-errors/ | 2026-11-26, whole page | `natural-transformation`, `limit-colimit`, `adjunction`, `monoidal-functor`, `monoid-object`, `kleisli-category`, `f-algebra`, `free-forgetful`, `yoneda`, `kan-extension`, `contravariant-functor`, `profunctor`, `monoidal-category`, `sheaf`, `category-theory-and-ai` |
+| Wrapper types | Arrow | https://arrow-kt.io/learn/typed-errors/wrappers/ | 2026-11-26, whole page | `natural-transformation`, `limit-colimit`, `monoidal-functor`, `monoid-object`, `kleisli-category`, `f-algebra`, `free-forgetful`, `yoneda`, `contravariant-functor`, `profunctor`, `monoidal-category`, `sheaf` |
+| Either & Ior (& Result) | Arrow | https://arrow-kt.io/learn/typed-errors/wrappers/either-and-ior/ | 2026-11-26, whole page | `limit-colimit`, `adjunction`, `monoidal-functor`, `monoid-object`, `kleisli-category`, `f-algebra`, `free-forgetful`, `contravariant-functor`, `monoidal-category` |
 | Type classes (former page) | Arrow | https://arrow-kt.io/learn/typeclasses/intro/ | 2026-11-26 — returns 404 | `functor` (negative evidence) |
-| Effect vs fp-ts | Effect | https://effect.website/docs/v3/additional-resources/effect-vs-fp-ts | 2026-11-26, first 6000 characters | `category`, `contravariant-functor` |
-| Expected errors | Effect | https://effect.website/docs/v3/error-management/expected-errors | 2026-11-26, first 9000 characters | `kleisli-category`, `monoid-object` |
-| fp-ts — introduction | Giulio Canti | https://gcanti.github.io/fp-ts/ | 2026-11-26, whole page | `category`, `functor` |
-| monocle-ts — home | Giulio Canti | https://gcanti.github.io/monocle-ts/ | 2026-11-26, whole page | `optics`, `functor` |
-| Scope functions | Kotlin | https://kotlinlang.org/docs/scope-functions.html | 2026-11-26, first 9000 characters | `category`, `functor` |
+| Effect vs fp-ts | Effect | https://effect.website/docs/v3/additional-resources/effect-vs-fp-ts | 2026-11-26, first 6000 characters | `category`, `natural-transformation`, `adjunction`, `exponential-ccc`, `yoneda`, `contravariant-functor`, `monoidal-category`, `category-theory-and-ai` |
+| Expected errors | Effect | https://effect.website/docs/v3/error-management/expected-errors | 2026-11-26, first 9000 characters | `functor`, `natural-transformation`, `limit-colimit`, `monoidal-functor`, `monoid-object`, `kleisli-category`, `free-forgetful`, `comonad`, `monoidal-category` |
+| fp-ts — introduction | Giulio Canti | https://gcanti.github.io/fp-ts/ | 2026-11-26, whole page | `category`, `functor`, `natural-transformation`, `f-algebra`, `monoid-object`, `kan-extension`, `sheaf` |
+| monocle-ts — home | Giulio Canti | https://gcanti.github.io/monocle-ts/ | 2026-11-26, whole page | `profunctor`, `optics` |
+| Scope functions | Kotlin | https://kotlinlang.org/docs/scope-functions.html | 2026-11-26, first 9000 characters | `category`, `exponential-ccc`, `optics` |
 | Null safety | Kotlin | https://kotlinlang.org/docs/null-safety.html | 2026-11-26, first 5000 characters | `functor`, `limit-colimit` |
-| Flows | Kotlin | https://kotlinlang.org/docs/coroutines-flow.html | 2026-11-26, first 6000 characters | `functor`, `comonad` |
+| Flows | Kotlin | https://kotlinlang.org/docs/coroutines-flow.html | 2026-11-26, first 6000 characters | `functor`, `f-algebra`, `comonad` |
 | `Option` in `std::option` | Rust | https://doc.rust-lang.org/std/option/enum.Option.html | 2026-11-26, first 9000 characters | `functor` |
 | Category Theory for Programmers: The Preface | Bartosz Milewski | https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/ | 2026-11-26, whole page | `category`; the license check above |
