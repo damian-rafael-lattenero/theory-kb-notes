@@ -46,9 +46,9 @@ They are cited by path and were not changed.
 |---|---|---|---|---|
 | Category Theory for Programmers | Milewski | blog series; no ISBN seen | `../official/milewski-ctfp/english/` | Yes: the blog; the conversion is CC BY-SA 4.0 |
 | Polynomial Functors: A General Theory of Interaction | Spivak & Niu | work in progress; none seen | `../official/poly-book/` | Yes (repo README) |
-| Seven Sketches in Compositionality: An Invitation to Applied Category Theory | Fong & Spivak, 2018 | arXiv 1803.05316 (v3, 2018-10-12) | abstract page only | Yes on arXiv; PDF only — cited, not copied |
-| Basic Category Theory | Leinster, 2016 | arXiv 1612.09375 (v2, 2025-08-26) | abstract page only | Yes on arXiv; PDF only — cited, not copied |
-| An Introduction to String Diagrams for Computer Scientists | Piedeleu & Zanasi, 2023 | arXiv 2305.08768 (v3, 2023-11-22) | abstract page and §1 of the HTML | Yes on arXiv; cited, not copied |
+| Seven Sketches in Compositionality: An Invitation to Applied Category Theory | Fong & Spivak, 2018 | arXiv 1803.05316 (v3, 2018-10-12) | https://arxiv.org/abs/1803.05316 — abstract page only | Yes on arXiv; PDF only — cited, not copied |
+| Basic Category Theory | Leinster, 2016 | arXiv 1612.09375 (v2, 2025-08-26) | https://arxiv.org/abs/1612.09375 — abstract page only | Yes on arXiv; PDF only — cited, not copied |
+| An Introduction to String Diagrams for Computer Scientists | Piedeleu & Zanasi, 2023 | arXiv 2305.08768 (v3, 2023-11-22) | https://arxiv.org/abs/2305.08768 (abstract page) and §1 of https://arxiv.org/html/2305.08768v3 | Yes on arXiv; cited, not copied |
 
 Only what the "Read at" column says was read. An abstract supports its own sentences and nothing more.
 
