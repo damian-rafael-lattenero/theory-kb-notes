@@ -51,7 +51,7 @@ lists that drops the last element makes `fmap id = id` false, and no type error 
 | TypeScript | fp-ts: type classes "built on laws rooted in abstract algebra and category theory"; "Higher Kinded Types, which TypeScript doesn't support natively", emulated. Effect documents `Effect.map` and `Effect.flatMap` among the APIs that short-circuit on the first error. | fp-ts; Effect, Expected errors |
 | Nushell | `each`: "Run a closure on each row of the input list, creating a new list with the results." Flag `--flatten, -f`: "Combine outputs into a single stream instead of collecting them to separate values." `par-each` does the same in parallel ("the list will become arbitrarily disordered"). The type-signature chapter documents basic, compound and union types and no generic parameter: `each` is written per concrete input. | `each`; `par-each`; Type signatures |
 | Scala | cats: "`Kleisli#map`, which only requires that `F[_]` have a `Functor` instance (e.g. is equipped with `map: F[A] => (A => B) => F[B]`)". | Kleisli (cats) |
-| Rust | `pub enum Option<T> { None, Some(T) }`; "The `map` method takes the `self` argument by value, consuming the original", so the example reads `text.as_ref().map(|s| s.len())`. | Rust, `Option` |
+| Rust | `pub enum Option<T> { None, Some(T) }`; "The `map` method takes the `self` argument by value, consuming the original", so the example reads `text.as_ref().map(\|s\| s.len())`. | Rust, `Option` |
 
 ## Where it emerges in architecture
 

@@ -48,7 +48,7 @@ candidate ignores the second component of a triple, so `m' (x, b) = (x, x, b)` a
 
 | Language | What its library documents | Source |
 |---|---|---|
-| Kotlin | Arrow's wrapper table: "`Either<E, A>` | `Left` contains value of type `E` | No | (core)"; "`Either<E, A>` only admits these two possibilities: a `Left` holding a value of type `E` or a `Right` holding a value of type `A`." The language adds null by type: "declare a variable with a `?` sign right after the variable type". | Arrow, Wrapper types; Either & Ior; Kotlin, Null safety |
+| Kotlin | Arrow's wrapper table: "`Either<E, A>` \| `Left` contains value of type `E` \| No \| (core)"; "`Either<E, A>` only admits these two possibilities: a `Left` holding a value of type `E` or a `Right` holding a value of type `A`." The language adds null by type: "declare a variable with a `?` sign right after the variable type". | Arrow, Wrapper types; Either & Ior; Kotlin, Null safety |
 | TypeScript | Effect: "Expected errors are tracked at the type level by the Effect data type"; `Effect.either` gives `Effect<A, E, R> -> Effect<Either<A, E>, never, R>`, where "the potential failure is now represented within the `Either`'s `Left` type". | Effect, Expected errors |
 | Nushell | The type-signature chapter documents both directions in types: compound "`record<type: int, bar: string>`, `table<name: string, size: filesize>`", and union "`oneof<int, string>` matches a value of any of the listed types". | Type signatures |
 
