@@ -37,7 +37,7 @@ and LYAH have no text on Yoneda; the rank-2 type is the manual's own definition.
 
 ## The trap
 
-"A polymorphic function can do anything with its argument." It can only use what it already holds.
+*A polymorphic function can do anything with its argument.* It can only use what it already holds.
 `alpha :: Reader () a -> Maybe a` has just two inhabitants, `dumb` and `obvious`: "(The only thing you
 can do with `g` is to apply it to the unit value `()`.)" — "these correspond to the two elements of
 the `Maybe ()` type".
@@ -47,7 +47,7 @@ the `Maybe ()` type".
 | Language | What its library documents | Source |
 |---|---|---|
 | Kotlin | no documented instance found (query: Yoneda, rank-2 type or continuation in the Arrow and Kotlin pages read). Arrow documents wrapper types only: `A?`, `Option<A>`, `Result<A>`, `Either<E, A>`, `Ior<E, A>`. | Arrow, Wrapper types |
-| TypeScript | no documented instance found (query: Yoneda or continuation in the Effect and fp-ts pages read). Effect documents a `.pipe()` method on each data type and "Dual APIs … 'data-last' and 'data-first' variants". | Effect vs fp-ts |
+| TypeScript | no documented instance found (query: Yoneda or continuation in the Effect and fp-ts pages read). Effect documents a `.pipe()` method on each data type and "Dual APIs ... 'data-last' and 'data-first' variants". | Effect vs fp-ts |
 | Nushell | `collect` hands the whole stream to one closure: "Collect a stream into a value." — `[1 2 3] \| collect { \|x\| $x.1 }` gives `2`. The page documents the shape and no law. | `collect` |
 | Scala | cats: for `Kleisli` the instances "often fix the input type (and the `F[_]`) and leave the output type free". | Kleisli (cats) |
 

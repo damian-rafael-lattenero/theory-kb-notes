@@ -6,7 +6,7 @@
 
 ## The shape
 
-- Background: a monoidal category `(C, ⊗, i)`; the tensor "must be a bifunctor because we need to lift pairs of morphisms".
+- Background: a monoidal category `(C, ⊗, i)`; it is "essential that the tensor product be a bifunctor because we need to lift pairs of morphisms".
 - Data: an object `m`; `μ : m ⊗ m → m`; `η : i → m`.
 - Associativity: `μ ∘ (μ ⊗ id)` and `μ ∘ (id ⊗ μ)` are equal through the associator.
 - Unit: `μ ∘ (η ⊗ id)` and `μ ∘ (id ⊗ η)` are identity through the left and right unitors.
@@ -45,7 +45,7 @@ This note lands on two Canon ids: `monad` for the second block, `semigroup-monoi
 
 ## The trap
 
-Reading *monoid* as *append*. "The `Monoid` methods are rather unfortunately named … this is misleading
+Reading *monoid* as *append*. "The `Monoid` methods are rather unfortunately named ... this is misleading
 since many monoids have little to do with appending": LYAH's own instances include `Product`, `Sum`,
 `Any` and `All`.
 
@@ -56,15 +56,15 @@ since many monoids have little to do with appending": LYAH's own instances inclu
 | Kotlin | Arrow's `ior` builder "has an additional parameter that specifies how to combine several errors". The combine function is supplied by the caller; the page states no associativity or unit law. | Arrow, Either & Ior |
 | TypeScript | Effect: "if a program can fail with multiple types of errors, they are automatically tracked as a union of those error types". fp-ts: its type classes "are built on laws rooted in abstract algebra and category theory". | Effect, Expected errors; fp-ts |
 | Nushell | `reduce`: "Aggregate a list (starting from the left) to a single value using an accumulator closure." Flag `--fold, -f {any}`: "Reduce with initial value." `[ 1 2 3 4 ] \| reduce {\|it, acc\| $it + $acc }` gives `10`. No law documented. | `reduce` |
-| Scala | cats: "`Kleisli[F, A, B]` … has a `Monad` instance as long as the chosen `F[_]` does". | Kleisli (cats) |
+| Scala | cats: "`Kleisli[F, A, B]` has a `Functor` instance as long as the chosen `F[_]` does. It has a `Monad` instance as long as the chosen `F[_]` does." | Kleisli (cats) |
 
 ## Where it emerges in architecture
 
 | Place | What the source says | Source |
 |---|---|---|
-| Distributed state | State-based CRDTs converge if "(i) the states of the CRDT are partially ordered according to ≤ forming a join semilattice; (ii) an operation modifies the state `s` of a replica by an inflation … s ≤ m(s); (iii) the merge function produces the join (least upper bound) of two states". The paper says "semilattice"; the step to *monoid object* is this note's, not the paper's. | Preguiça, Baquero & Shapiro |
+| Distributed state | State-based CRDTs converge if "(i) the states of the CRDT are partially ordered according to ≤ forming a join semilattice; (ii) an operation modifies the state `s` of a replica by an inflation ... s ≤ m(s); (iii) the merge function produces the join (least upper bound) of two states". The paper says "semilattice"; the step to *monoid object* is this note's, not the paper's. | Preguiça, Baquero & Shapiro |
 | Data pipelines | Word count is a monoid homomorphism, `f(s1 + s2) = f(s1) ⊕ f(s2)`; "The homomorphism property is the 'secret sauce' that ensures a Map-Reduce style computation of word frequencies gives the same result, no matter how we split up the document corpus." | Andrzejewski |
-| Programs | "the program constructs `;` and `skip` … acquire a *monoid* structure, with the binary operation `;` as its multiplication and the constant `skip` as its identity element." | Piedeleu & Zanasi, §1 |
+| Programs | "the program constructs `;` and `skip` ... acquire a *monoid* structure, with the binary operation `;` as its multiplication and the constant `skip` as its identity element." | Piedeleu & Zanasi, §1 |
 
 ## Sources
 

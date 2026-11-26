@@ -6,7 +6,7 @@
 
 ## The shape
 
-No text under `../../official/` defines "monoidal functor" (no hit for the phrase in `milewski-ctfp`
+No text of the two mirrors defines "monoidal functor" (no hit for the phrase in `milewski-ctfp`
 or `poly-book`). The shape below is the one the Typeclassopedia gives for Haskell, which names it a
 "*lax* monoidal functor".
 
@@ -47,7 +47,7 @@ order in which we evaluate the function and its argument doesn't matter". That i
 reading: with `(<*>)` both operands are values from the start, while `(>>=) :: m a -> (a -> m b) -> m b`
 builds its second from the first's result. The encoding only approximates the mathematics: the laws
 hold "up to isomorphism rather than equality" (`(x,())` ≅ `x`), and the naturality law "in the context
-of Haskell … is a free theorem", so it is not a law anyone checks.
+of Haskell ... is a free theorem", so it is not a law anyone checks.
 
 ## The trap
 

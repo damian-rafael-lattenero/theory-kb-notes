@@ -32,7 +32,7 @@ eta . traverse f = traverse (eta . f)    -- "by parametricity", for a law-abidin
 ```
 
 No type class carries it: a natural transformation is written as a parametrically polymorphic
-function. "any polymorphic function of the type `alpha :: F a -> G a` … automatically satisfies the
+function. "any polymorphic function of the type ... automatically satisfies the
 naturality condition" — the free theorem of parametricity. The encoding only approximates the
 mathematics there: the theorem rests on "One formula must work across all types", while a function
 constrained by a type class is given per instance, and the mirrored manuals state nothing for that case.

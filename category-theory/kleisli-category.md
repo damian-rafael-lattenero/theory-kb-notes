@@ -44,7 +44,7 @@ laws above are not checked by the compiler.
 
 ## The trap
 
-Composing `a -> m b` with plain composition. "we cannot use `Function1.compose` … The output type of
+Composing `a -> m b` with plain composition. "we cannot use `Function1.compose` ... The output type of
 `parse` is `Option[Int]` whereas the input type of `reciprocal` is `Int`": the composite must thread
 the wrapped value, which is what `>=>` does and `.` cannot.
 

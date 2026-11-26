@@ -33,17 +33,17 @@ instance Contravariant (Op r) where
 newtype Op a b = Op (b -> a)             -- the opposite category, as a Category instance
 ```
 
-"The function `f` inserts itself *before* … the contents of `Op`": a consumer of `a` is mapped by
+"The function `f` inserts itself *before* ... the contents of `Op`": a consumer of `a` is mapped by
 precomposition. The encoding only approximates the mathematics: the Typeclassopedia has no
 `Contravariant` section and LYAH none; and a polymorphic function between two contravariant functors
 "is not a natural transformation in `Hask`", though "they satisfy the 'opposite' naturality
-condition: `contramap f . predToStr = predToStr . contramap f`".
+condition" — namely `contramap f . predToStr = predToStr . contramap f`.
 
 ## The trap
 
 Trying to make the function type a functor in its argument. "With just two functions taking `a` and
 returning, respectively, `b` and `r`, there is simply no way to build a function taking `b` and
-returning `r`!" Fix the argument instead: "we can't write `instance Functor Either where`, but we can
+returning `r`!" Fix the argument instead — "we can't write `instance Functor Either where`, but we can
 write `instance Functor (Either a)` where".
 
 ## What other languages make of it
@@ -51,7 +51,7 @@ write `instance Functor (Either a)` where".
 | Language | What its library documents | Source |
 |---|---|---|
 | Kotlin | Arrow documents `mapLeft`, "which applies a function when the value represents an error" — a map on the error side, with no variance statement. no documented instance found (query: contravariance in the Arrow and Kotlin pages read). | Arrow, Either & Ior |
-| TypeScript | Effect states the variance of the environment parameter for both libraries: "In fp-ts, the `R` type parameter is contravariant … In Effect, the `R` type parameter is covariant and all APIs have the ability to merge dependencies at the type level". | Effect vs fp-ts |
+| TypeScript | Effect states the variance of the environment parameter for both libraries: "In fp-ts, the `R` type parameter is contravariant"; "in Effect, the `R` type parameter is covariant and all APIs have the ability to merge dependencies at the type level". | Effect vs fp-ts |
 | Nushell | Predicates take the input as it comes: `where` "Filter values of an input list based on a condition."; `any` "Tests if any element of the input fulfills a predicate expression." no documented instance found (query: `grep -rli "contravariant" book lang-guide commands/docs` — 0 files). | `where`; `any` |
 | Scala | cats: for `Kleisli[F, A, B]` the instances "often fix the input type (and the `F[_]`) and leave the output type free". | Kleisli (cats) |
 

@@ -52,7 +52,7 @@ Reading left to right silently swaps the program.
 
 | Language | What its library documents | Source |
 |---|---|---|
-| Kotlin | Composition by chaining: the scope functions `let`, `run`, `with`, `apply`, `also`; "`let`, `run`, and `with` return the lambda result. So you can use them when … chaining operations on the result". The docs warn to "be careful when chaining them". | Kotlin, Scope functions |
+| Kotlin | Composition by chaining: the scope functions `let`, `run`, `with`, `apply`, `also`; "`let`, `run`, and `with` return the lambda result. So you can use them when ... chaining operations on the result". The docs warn to "be careful when chaining them". | Kotlin, Scope functions |
 | TypeScript | Effect documents "a `.pipe()` method on each data type, making it more convenient to work with pipelines without the need to explicitly import the `pipe` function". fp-ts documents "a few general functions to support you with composition". | Effect vs fp-ts; fp-ts |
 | Nushell | "A pipeline is composed of three parts: the input, the filter, and the output." A custom command declares its arrow: `def "str stats" []: string -> record { {} }`. | Pipelines; Custom Commands |
 | Scala | cats: plain functions compose (`countCats compose twice`); `Kleisli[F[_], A, B]` is "a wrapper around the function `A => F[B]`". | Kleisli (cats) |

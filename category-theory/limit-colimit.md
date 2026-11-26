@@ -31,8 +31,8 @@ factorizer :: (c -> a) -> (c -> b) -> (c -> (a, b))
 factorizer p q = \x -> (p x, q x)
 ```
 
-The product lands as the pair; for the coproduct "it's easier to understand … in terms of types: it's a
-tagged union of two types" — `Either e a`, "either a `Right` value … or … a `Left` value, signifying
+The product lands as the pair; for the coproduct "it's easier to understand ... in terms of types: it's a
+tagged union of two types" — `Either e a`, "either a `Right` value ... or ... a `Left` value, signifying
 failure". The encoding only approximates the mathematics: a limit "doesn't always exist, but when it
 does, it is unique up to a unique isomorphism", so `(a, b)` is one representative and a record with two
 fields is another; and the language has no limit of a general diagram — the mirrored manuals do not
@@ -40,7 +40,7 @@ cover colimits, pullbacks or pushouts (no hit for those words).
 
 ## The trap
 
-"A type with two projections" is not yet a product; the factorizer must be unique. Milewski's second
+*A type with two projections* is not yet a product; the factorizer must be unique. Milewski's second
 candidate ignores the second component of a triple, so `m' (x, b) = (x, x, b)` and
 `m' (x, b) = (x, 42, b)` both factorize `fst` and `snd`: too much junk, no product.
 

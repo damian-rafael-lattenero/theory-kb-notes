@@ -28,7 +28,7 @@ use Kan extensions to derive limits, colimits, adjunctions, monads, the Yoneda l
 ```haskell
 newtype Ran k d a = Ran (forall i. (a -> k i) -> d i)
 data Lan k d a = forall i. Lan (k i -> a) (d i)
-data FreeF f a = forall i. FMap (i -> a) (f i)       -- "a free functor based on f"
+data FreeF f a = forall i. FMap (i -> a) (f i)       -- the free functor based on f
 ```
 
 "We replace the end with the universal quantifier, and hom-sets with function types." The free

@@ -42,7 +42,7 @@ a `Tree`: try as we might, there is no way to implement it using `Foldable`".
 
 ## The trap
 
-"A fold is a loop, and the accumulator is an argument." The algebra fixes the pattern:
+*A fold is a loop, and the accumulator is an argument.* The algebra fixes the pattern:
 `foldr f acc (x:xs) = f x (foldr f acc xs)` passes the recursive call *as an argument to `f`*, so it
 terminates on an infinite list "provided `f` is lazy in its right argument"; `foldl` cannot.
 
@@ -50,8 +50,8 @@ terminates on an infinite list "provided `f` is lazy in its right argument"; `fo
 
 | Language | What its library documents | Source |
 |---|---|---|
-| Kotlin | Arrow's `mapOrAccumulate` "applies the same computation uniformly to elements of an `Iterable`" — an aggregation with accumulated errors. Flow: "Intermediate operators … consume values from a flow, apply an operation to them, and return another flow"; a collector "consumes the transformed values". | Arrow, Either & Ior; Kotlin, Flows |
-| TypeScript | fp-ts: "Data types are not stack safe and there is no trampolining implementation. But for traversing and sequencing lists there is a stack safe and optimized version in each data types." | fp-ts |
+| Kotlin | Arrow's `mapOrAccumulate` "applies the same computation uniformly to elements of an `Iterable`" — an aggregation with accumulated errors. Flow: "Intermediate operators ... consume values from a flow, apply an operation to them, and return another flow"; a collector "consumes the transformed values". | Arrow, Either & Ior; Kotlin, Flows |
+| TypeScript | fp-ts: "[D]ata types are not stack safe and there is no trampolining implementation. But for traversing and sequencing lists there is a stack safe and optimized version in each data types." | fp-ts |
 | Nushell | `reduce`: "Aggregate a list (starting from the left) to a single value using an accumulator closure." Flag `--fold, -f {any}`: "Reduce with initial value" — function and starting value, the two components of the algebra. | `reduce` |
 
 ## Where it emerges in architecture

@@ -33,7 +33,7 @@ curry :: ((a, b) -> c) -> (a -> b -> c)
 curry f a b = f (a, b)
 ```
 
-"Unit is known as `return` (or `pure` …)" and "counit as `extract`". The encoding only approximates
+"Unit is known as `return` (or `pure`...)" and "counit as `extract`". The encoding only approximates
 the mathematics: monads "only rarely" get factorized into adjoint functors, "because those functors
 would normally take us out of `Hask`"; the class above is for endofunctors. The Typeclassopedia has no
 `Adjunction` section, so the mirrored manuals document neither the class nor its laws.
